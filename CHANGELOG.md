@@ -1,5 +1,22 @@
 # Changelog
 
+## v5.1.36 (12/11/2026)
+## Changes
+## 🔧 Maintenance
+
+- Revert "fix(ci): use github.token for release workflows" @soimkim (#227)
+- fix(ci): use github.token for release workflows @soimkim (#226)
+
+---
+
+## v5.1.35 (28/10/2026)
+## Changes
+## 🔧 Maintenance
+
+- fix(SPDX): improve cross-platform output and data handling @JustinWonjaePark (#225)
+
+---
+
 ## v5.1.34 (15/10/2026)
 ## Changes
 ## 🔧 Maintenance
@@ -278,20 +295,3 @@ Removed the Vulnerability Link column from binary analysis output. (#204)
 ## 🔧 Maintenance
 
 - Modify when exceeding the max. url length @bjk7119 (#144)
-
----
-
-## v5.1.6 (09/05/2025)
-## Changes
-## 🔧 Maintenance
-
-- Handling of exceeding  max. url length @bjk7119 (#143)
-- Import exclude path fct. from FL util @bjk7119 (#142)
-
----
-
-## v5.1.5 (11/02/2025)
-## Changes
-## 🐛 Hotfixes
-
-- Fix to print excel file by default @bjk7119 (#141)
